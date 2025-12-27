@@ -1,0 +1,117 @@
+# Compiled Object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+cshark
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.bak
+*.orig
+
+# Build directories
+build/
+dist/
+bin/
+obj/
+
+# Core dumps
+core
+core.*
+vgcore.*
+
+# Dependency files
+*.d
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# Autotools
+.deps/
+.libs/
+*.lo
+Makefile.in
+/autom4te.cache
+/aclocal.m4
+/compile
+/configure
+/depcomp
+/install-sh
+/missing
+/stamp-h1
+
+# Package files
+*.tar.gz
+*.zip
+*.rpm
+*.deb
+
+# Valgrind output
+*.memcheck
+*.valgrind
+
+# Coverage
+*.gcda
+*.gcno
+*.gcov
+coverage/
+
+# Capture files (optional - uncomment if you don't want to track packet captures)
+# *.pcap
+# *.pcapng
+
+# Temporary files
+*.tmp
+*.temp
